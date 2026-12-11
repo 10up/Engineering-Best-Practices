@@ -129,7 +129,7 @@ This can also cause the [Properly size images](https://developer.chrome.com/en/d
 
 Reducing the number of image requests a webpage makes is the best approach to improve image performance. This requires effective design and UX decisions. Additionally, using [SVGs](https://developer.mozilla.org/en-US/docs/Web/SVG/Element/svg) instead of images for icons, decorative elements, animations, and other site elements can improve bandwidth and page load time.
 
-Use tools like [SVGOMG](https://svgomg.net/) to optimize and minify SVG elements through build managers or manually in the browser where needed.
+Use tools like [SVGOMG](https://jakearchibald.github.io/svgomg/) to optimize and minify SVG elements through build managers or manually in the browser where needed.
 
 <h3 id="optimising-rich-media">2. Optimising Rich Media {% include Util/link_anchor anchor="optimising-rich-media" %}</h3>
 
