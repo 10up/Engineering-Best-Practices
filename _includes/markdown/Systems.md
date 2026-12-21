@@ -262,7 +262,7 @@ New sites should implement HTTPS (Hypertext Transfer Protocol Secure) unless the
 
 * **Performance:** The HTTP/2 web protocol includes numerous performance benefits such as allowing multiple requests to be sent over a single connection, which only works on websites running on HTTPS.
 
-* **SEO:** While Google's search algorithms are ever-evolving, [Google is moving towards making sure that HTTPS sites will get a page rank boost](https://webmasters.googleblog.com/2014/08/https-as-ranking-signal.html). Using HTTPS automatically gives sites ranking improvements over non-HTTPS websites.
+* **SEO:** While Google's search algorithms are ever-evolving, [Google is moving towards making sure that HTTPS sites will get a page rank boost](https://developers.google.com/search/blog/2014/08/https-as-ranking-signal). Using HTTPS automatically gives sites ranking improvements over non-HTTPS websites.
 
 * **Browser Compatibility:** Modern browsers such as Google Chrome and Firefox display a 'Not Secure' message on any page where data is entered into a form that isn't protected by HTTPS. This is a poor experience for users that could result in an increased bounce rate.
 

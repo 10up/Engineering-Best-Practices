@@ -536,7 +536,7 @@ To validate is to ensure the data you've requested of the user matches what they
 
 Validation is always preferred to sanitization. Any non-static data that is stored in the database must be validated or sanitized. Not doing so can result in creating potential security vulnerabilities.
 
-WordPress has a number of [validation](https://developer.wordpress.org/plugins/security/data-validation/#core-wordpress-functions) and [sanitization](https://developer.wordpress.org/themes/theme-security/data-sanitization-escaping/#sanitization-securing-input) functions built-in.
+WordPress has a number of [validation](https://developer.wordpress.org/plugins/security/data-validation/#core-wordpress-functions) and [sanitization](https://developer.wordpress.org/apis/security/sanitizing/) functions built-in.
 
 Sometimes it can be confusing as to which is the most appropriate for a given situation. Other times, it's even appropriate to write our own sanitization and validation methods.
 
